@@ -5,7 +5,7 @@
 
 ## 1. 대표 프로젝트
 
-### [익명 투표 SNS의 사용자 행동과 결제 전환](./sns-user-behavior-analysis/README.md)
+### [익명 투표 SNS의 사용자 행동과 결제 전환](https://github.com/LEEJOUNGHYEON/sns-user-behavior-analysis)
 
 결제하지 않은 사용자도 재화를 반복적으로 사용했습니다. 미결제자 3,009명의 재화 사용 횟수 중앙값은 **14회**였습니다. 무료 투표 보상이 결제와 어떤 관계가 있는지 확인하기 위해 첫 힌트 사용 전 행동을 재구성했습니다.
 
@@ -23,10 +23,10 @@
 
 | 프로젝트 | 분석 질문 | 주요 결과 |
 |---|---|---|
-| [익명 투표 SNS](./sns-user-behavior-analysis/README.md) | 투표 완료 횟수에 따라 결제율이 달라질까? | 투표 0세트와 6세트 이상 집단의 30일 결제율 차이 **10.41%p** |
-| [공유 오피스](./coworking-space-conversion/README.md) | 어떤 체험 행동이 결제와 관련 있을까? | 6,026명 분석 · LightGBM ROC-AUC **0.633** |
-| [채용 플랫폼](./recruitment-funnel-analysis/README.md) | 공고 조회 후 어디서 이탈할까? | 상세 조회자의 **53.77%**가 지원서 작성 전에 이탈 |
-| [서울시 지하철](./seoul-subway-safety-analysis/README.md) | 어느 승강장부터 점검할까? | 출입문·발 빠짐 사고의 **59.53%**가 곡선 승강장에서 발생 |
+| [익명 투표 SNS](https://github.com/LEEJOUNGHYEON/sns-user-behavior-analysis) | 투표 완료 횟수에 따라 결제율이 달라질까? | 투표 0세트와 6세트 이상 집단의 30일 결제율 차이 **10.41%p** |
+| [공유 오피스](https://github.com/LEEJOUNGHYEON/coworking-space-conversion) | 어떤 체험 행동이 결제와 관련 있을까? | 6,026명 분석 · LightGBM ROC-AUC **0.633** |
+| [채용 플랫폼](https://github.com/LEEJOUNGHYEON/recruitment-funnel-analysis) | 공고 조회 후 어디서 이탈할까? | 상세 조회자의 **53.77%**가 지원서 작성 전에 이탈 |
+| [서울시 지하철](https://github.com/LEEJOUNGHYEON/seoul-subway-safety-analysis) | 어느 승강장부터 점검할까? | 출입문·발 빠짐 사고의 **59.53%**가 곡선 승강장에서 발생 |
 
 ## 3. 분석 도구와 활용 사례
 
